@@ -1,6 +1,6 @@
-# Plan, then paint: label-free ImageNet from 256 numbers
+# Hierarchical Representation-Conditioned Latent Diffusion for Label-Free ImageNet Generation
 
-**An image generator that decides what to draw by itself, then draws it from only 256 numbers.**
+**Plan, then paint: an image generator that decides what to draw by itself, then draws it from only 256 numbers.**
 
 Image generators are usually told what to make, through a class label or a text prompt. This one gets neither. It first *imagines* a scene, then what belongs in each part of it, and only then paints the picture. It learned from 1.28 million ImageNet photos without reading a single label.
 
