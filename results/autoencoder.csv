@@ -1,0 +1,5 @@
+stage,total_steps,rfid50k_train,rfid50k_val
+first training,60000,10.232,11.297
+trained longer,120000,7.502,8.510
+trained longer,220000,5.885,6.901
+decoder fine-tuned from 220k,40000,5.782,6.793

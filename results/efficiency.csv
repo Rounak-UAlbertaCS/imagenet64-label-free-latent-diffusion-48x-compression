@@ -1,0 +1,4 @@
+space,values_per_image,compression,unet_params_m,train_images_per_s,train_mb_per_image,sample_images_per_s,gflops_per_evaluation
+4x8x8 latent (this project),256,48,76.8,983.4,16.2,42.82,5.26
+4x16x16 latent,1024,12,76.8,266.2,72.7,11.81,21.87
+3x64x64 pixels,12288,1,67.9,27.6,845.9,1.26,285.59

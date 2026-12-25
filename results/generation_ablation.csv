@@ -1,0 +1,4 @@
+plan_given_to_generator,gfid10k_no_guidance,gfid10k_autoguidance,guide_step,guide_weight
+none,21.622,19.331,30000,1.0
+whole scene,17.986,15.257,30000,2.0
+whole scene + four regions,17.041,14.865,20000,1.0

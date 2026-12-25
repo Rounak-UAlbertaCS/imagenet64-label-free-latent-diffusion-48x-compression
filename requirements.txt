@@ -1,0 +1,7 @@
+torch>=2.1
+torchvision
+numpy
+pillow
+lpips
+pytorch-fid
+pytest
