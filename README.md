@@ -54,7 +54,7 @@ That is about **36x faster training and 34x faster sampling than working on pixe
 
 ## How good is the compression?
 
-Rebuilding 50,000 training photos from their 256 numbers now gives a reconstruction FID of **5.78** (6.79 on validation photos). It began at 10.23 and fell with longer training. The generation scores above use an earlier version of the autoencoder (7.50), so the next run starts from a better one.
+Rebuilding 50,000 training photos from their 256 numbers now gives a reconstruction FID of **5.07** (6.12 on validation photos). It began at 10.23 and fell with longer training. The generation scores above use an earlier version of the autoencoder (7.50), so the next run starts from a better one.
 
 ## More samples
 
